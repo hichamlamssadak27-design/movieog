@@ -25,6 +25,11 @@
     <a class="side-menu-item" href="channel.html?type=new_added"><span class="dot"></span>New Added</a>
     <a class="side-menu-item" href="channel.html?type=english"><span class="dot"></span>English Movies</a>
     <a class="side-menu-item" href="channel.html?type=classic"><span class="dot"></span>Classic Movies</a>
+    <a class="side-menu-item" href="channel.html?type=japanese"><span class="dot"></span>Japanese Movies</a>
+    <a class="side-menu-item" href="channel.html?type=italian"><span class="dot"></span>Italian Movies</a>
+    <a class="side-menu-item" href="channel.html?type=russian"><span class="dot"></span>Russian Movies</a>
+    <a class="side-menu-item" href="channel.html?type=spanish"><span class="dot"></span>Spanish Movies</a>
+    <a class="side-menu-item" href="channel.html?type=french"><span class="dot"></span>French Movies</a>
     <div class="side-menu-item" onclick="closeSideMenu(); openHowToWatchModal();"><span class="dot"></span>How to Watch</div>
   </div>
 
@@ -65,6 +70,7 @@
 
 </div>
 <script src="data.js"></script>
+<script src="categories.js"></script>
 <script>
     const CARDS_PER_PAGE = 10;
     let currentPage = 1;
@@ -148,7 +154,7 @@
         pagContainer.style.display = 'none';
         container.innerHTML = '';
         const results = games.filter(function(g){
-            const haystack = (g.title + ' ' + (g.category === 'classic' ? 'classic' : 'english')).toLowerCase();
+            const haystack = (g.title + ' ' + categoryNames(g).join(' ')).toLowerCase();
             return haystack.indexOf(q) !== -1;
         });
         if (results.length === 0) {
