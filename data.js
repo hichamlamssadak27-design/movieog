@@ -36,13 +36,13 @@ const games = [
 { title:"Post 10", epCount:1, categories:["english"], img:"https://imglink.cc/cdn/4gGg_pG1wZ.jpg", views:"3,854 Total views", episodes:[{title:"Video",date:"2004",duration:"1:20:00",thumbnail:"https://imglink.cc/cdn/Xc8XDs0_Y_.jpg"}] },
 { title:"Post ", epCount:1, categories:["english"], img:"https://imglink.cc/cdn/J3yvjuoqx9.jpg", views:"5,295 Total views", episodes:[{title:"Video",date:"2022",duration:"1:57:00",thumbnail:"https://imglink.cc/cdn/8scv_A9iqo.jpg"}] },
 { title:"Post ", epCount:1, categories:["english"], img:"https://imglink.cc/cdn/GJNeHcbkvx.jpg", views:"3,275 Total views", episodes:[{title:"Video",date:"2010",duration:"2:07:00",thumbnail:"https://imglink.cc/cdn/TFjmC_15oA.jpg"}] },
-{ title:"Post ", epCount:1, categories:["english"], img:"https://imglink.cc/cdn/UF0Vk3YotI.jpg", views:"3,275 Total views", episodes:[{title:"Video",date:"2016",duration:"2:18:00",thumbnail:"https://imglink.cc/cdn/-gLFqqJbqY.jpg"}] },
+{ title:"Post ", epCount:1, categories:["english"], img:"https://imglink.cc/cdn/UF0Vk3YotI.jpg", views:"3,135 Total views", episodes:[{title:"Video",date:"2016",duration:"2:18:00",thumbnail:"https://imglink.cc/cdn/-gLFqqJbqY.jpg"}] },
 { title:"Post ", epCount:1, categories:["english"], img:"https://imglink.cc/cdn/e6gY1K2Qn1.jpg", views:"4,632 Total views", episodes:[{title:"Video",date:"2026",duration:"1:21:00",thumbnail:"https://imglink.cc/cdn/S3IHiaTo7s.jpg"}] },
 { title:"Post ", epCount:1, categories:["english"], img:"https://imglink.cc/cdn/EOfSOsiMsn.jpg", views:"3,742 Total views", episodes:[{title:"Video",date:"2004",duration:"1:40:00",thumbnail:"https://imglink.cc/cdn/SDKfTCdHam.jpg"}] },
 { title:"Post ", epCount:1, categories:["english"], img:"https://imglink.cc/cdn/JOw36uWqa8.jpg", views:"6,647 Total views", episodes:[{title:"Video",date:"2015",duration:"2:33:00",thumbnail:"https://imglink.cc/cdn/6UZcu-2aGc.jpg"}] },
-{ title:"Post ", epCount:1, categories:["english"], img:"https://imglink.cc/cdn/JOw36uWqa8.jpg", views:"3,852 Total views", episodes:[{title:"Video",date:"2015",duration:"2:13:00",thumbnail:"https://imglink.cc/cdn/j5LrG1Eyvy.jpg"}] },
+{ title:"Post ", epCount:1, categories:["english"], img:"https://imglink.cc/cdn/ygLUwvT69B.jpg", views:"3,852 Total views", episodes:[{title:"Video",date:"2015",duration:"2:13:00",thumbnail:"https://imglink.cc/cdn/j5LrG1Eyvy.jpg"}] },
 { title:"Post ", epCount:1, categories:["english"], img:"https://imglink.cc/cdn/TA7vo-ZTax.jpg", views:"5,632 Total views", episodes:[{title:"Video",date:"2014",duration:"2:26:00",thumbnail:"https://imglink.cc/cdn/yHMrAsp1Ac.jpg"}] },
-{ title:"Post ", epCount:1, categories:["english"], img:"https://imglink.cc/cdn/2wUyQARHir.jpg", views:"5,632 Total views", episodes:[{title:"Video",date:"2019",duration:"2:13:00",thumbnail:"https://imglink.cc/cdn/Cg0sDXoy7b.jpg"}] },
+{ title:"Post ", epCount:1, categories:["english"], img:"https://imglink.cc/cdn/2wUyQARHir.jpg", views:"3,481 Total views", episodes:[{title:"Video",date:"2019",duration:"2:13:00",thumbnail:"https://imglink.cc/cdn/Cg0sDXoy7b.jpg"}] },
 { title:"Post ", epCount:1, categories:["english"], img:"https://imglink.cc/cdn/vw2Tzcyygf.jpg", views:"3,631 Total views", episodes:[{title:"Video",date:"2008",duration:"2:48:00",thumbnail:"https://imglink.cc/cdn/y4cdusQb9_.jpg"}] },
 
 ];
