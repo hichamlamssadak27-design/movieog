@@ -113,7 +113,7 @@ function createMovieCard(game, index, targetContainer) {
     imgWrap.appendChild(img);
     const hdBadge = document.createElement('span');
     hdBadge.className = 'hd-badge';
-    hdBadge.textContent = 'HD';
+    hdBadge.textContent = 'FHD';
     imgWrap.appendChild(hdBadge);
     const cardDate = game.episodes[0] ? formatCardDate(game.episodes[0].date) : '';
     if (cardDate) {
