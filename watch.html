@@ -126,6 +126,7 @@
 
 </div>
 <script src="data.js"></script>
+<script src="categories.js"></script>
 <script>
     let currentGameIndex = 0;
     let currentEpisodeIndex = 0;
@@ -297,7 +298,7 @@
 
         document.getElementById('watchDetails').innerHTML =
             '<strong>Movie:</strong> ' + game.title + '<br>' +
-            '<strong>Genre:</strong> ' + (game.category === 'classic' ? 'Classic' : 'English') + '<br>' +
+            '<strong>Genre:</strong> ' + (categoryNames(game).join(', ') || '—') + '<br>' +
             '<strong>Date:</strong> ' + episode.date + '<br>' +
             '<strong>Views:</strong> ' + game.views;
 
