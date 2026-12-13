@@ -24,16 +24,16 @@ function formatDuration(durStr) {
 //   episodes   one entry: date ("YYYY-MM-DD"), duration ("1:42:10"), thumbnail URL (16:9)
 // New movies go at the END of the list: the "New Added" section shows the last 10.
 const games = [
-{ title:"Post 1", epCount:1, category:"english", img:"https://imglink.cc/cdn/YJ5ppBhr7G.jpg", views:"236,684 Total views", episodes:[{title:"Video",date:"2024",duration:"1:42:10",thumbnail:"data:https://imglink.cc/cdn/DsEDsK1Cfv.jpg"}] },
-{ title:"Post 2", epCount:1, category:"classic", img:"https://imglink.cc/cdn/Lan21M7Aad.jpg", views:"236,684 Total views", episodes:[{title:"Video",date:"2024",duration:"1:42:10",thumbnail:"data:https://imglink.cc/cdn/edbL9dLYIw.jpg"}] },
-{ title:"Post 3", epCount:1, category:"english", img:"https://imglink.cc/cdn/OiuGnJ7t73.jpg", views:"236,684 Total views", episodes:[{title:"Video",date:"2024",duration:"1:42:10",thumbnail:"data:https://imglink.cc/cdn/AvBnOimtpz.jpg"}] },
-{ title:"Post 4", epCount:1, category:"classic", img:"https://imglink.cc/cdn/3ffpoRjb31.jpg", views:"236,684 Total views", episodes:[{title:"Video",date:"2024",duration:"1:42:10",thumbnail:"data:https://imglink.cc/cdn/ng0eJJUwqY.jpg"}] },
-{ title:"Post 5", epCount:1, category:"english", img:"https://imglink.cc/cdn/So9fNgtWM3.jpg", views:"236,684 Total views", episodes:[{title:"Video",date:"2024",duration:"1:42:10",thumbnail:"data:https://imglink.cc/cdn/S6riqFZjjJ.jpg"}] },
-{ title:"Post 6", epCount:1, category:"classic", img:"https://imglink.cc/cdn/APg1d8PMAX.jpg", views:"236,684 Total views", episodes:[{title:"Video",date:"2024",duration:"1:42:10",thumbnail:"data:https://imglink.cc/cdn/m97B6XJ6fJ.jpg"}] },
-{ title:"Post 7", epCount:1, category:"english", img:"https://imglink.cc/cdn/u149BiEtqI.jpg", views:"236,684 Total views", episodes:[{title:"Video",date:"2024",duration:"1:42:10",thumbnail:"data:https://imglink.cc/cdn/4YD5dd-EbG.jpg"}] },
-{ title:"Post 8", epCount:1, category:"classic", img:"https://imglink.cc/cdn/5r1WRHGd4Y.jpg", views:"236,684 Total views", episodes:[{title:"Video",date:"2024",duration:"1:42:10",thumbnail:"data:https://imglink.cc/cdn/ng0eJJUwqY.jpg"}] },
-{ title:"Post 9", epCount:1, category:"english", img:"https://imglink.cc/cdn/4gGg_pG1wZ.jpg", views:"236,684 Total views", episodes:[{title:"Video",date:"2024",duration:"1:42:10",thumbnail:"data:https://imglink.cc/cdn/Xc8XDs0_Y_.jpg"}] },
-{ title:"Post 10", epCount:1, category:"classic", img:"https://imglink.cc/cdn/FhG6LsqT23.jpg", views:"236,684 Total views", episodes:[{title:"Video",date:"2024",duration:"1:42:10",thumbnail:"data:https://imglink.cc/cdn/Hy1v_2Z-V_.jpg"}] },
+{ title:"Post 1", epCount:1, categories:["english"], img:"https://imglink.cc/cdn/Lan21M7Aad.jpg", views:"5,474 Total views", episodes:[{title:"Video",date:"2010",duration:"2:03:00",thumbnail:"https://imglink.cc/cdn/edbL9dLYIw.jpg"}] },
+{ title:"Post 2", epCount:1, categories:["english"], img:"https://imglink.cc/cdn/OiuGnJ7t73.jpg", views:"4,753 Total views", episodes:[{title:"Video",date:"2026",duration:"2:58:00",thumbnail:"https://imglink.cc/cdn/AvBnOimtpz.jpg"}] },
+{ title:"Post 3", epCount:1, categories:["english"], img:"https://imglink.cc/cdn/YJ5ppBhr7G.jpg", views:"5,376 Total views", episodes:[{title:"Video",date:"2013",duration:"2:36:00",thumbnail:"https://imglink.cc/cdn/DsEDsK1Cfv.jpg"}] },
+{ title:"Post 4", epCount:1, categories:["english"], img:"https://imglink.cc/cdn/3ffpoRjb31.jpg", views:"2,373 Total views", episodes:[{title:"Video",date:"2013",duration:"1:49:00",thumbnail:"https://imglink.cc/cdn/ng0eJJUwqY.jpg"}] },
+{ title:"Post 5", epCount:1, categories:["english"], img:"https://imglink.cc/cdn/So9fNgtWM3.jpg", views:"1,728 Total views", episodes:[{title:"Video",date:"2026",duration:"2:22:00",thumbnail:"https://imglink.cc/cdn/S6riqFZjjJ.jpg"}] },
+{ title:"Post 6", epCount:1, categories:["english"], img:"https://imglink.cc/cdn/FhG6LsqT23.jpg", views:"3,646 Total views", episodes:[{title:"Video",date:"2022",duration:"1:50:00",thumbnail:"https://imglink.cc/cdn/Hy1v_2Z-V_.jpg"}] },
+{ title:"Post 7", epCount:1, categories:["english"], img:"https://imglink.cc/cdn/APg1d8PMAX.jpg", views:"2,752 Total views", episodes:[{title:"Video",date:"2025",duration:"2:13:00",thumbnail:"https://imglink.cc/cdn/m97B6XJ6fJ.jpg"}] },
+{ title:"Post 8", epCount:1, categories:["english"], img:"https://imglink.cc/cdn/u149BiEtqI.jpg", views:"4,853 Total views", episodes:[{title:"Video",date:"2026",duration:"2:22:00",thumbnail:"https://imglink.cc/cdn/4YD5dd-EbG.jpg"}] },
+{ title:"Post 9", epCount:1, categories:["english"], img:"https://imglink.cc/cdn/5r1WRHGd4Y.jpg", views:"2,642 Total views", episodes:[{title:"Video",date:"2026",duration:"1:31:00",thumbnail:"https://imglink.cc/cdn/m6oKnlzmAF.jpg"}] },
+{ title:"Post 10", epCount:1, categories:["english"], img:"https://imglink.cc/cdn/4gGg_pG1wZ.jpg", views:"3,854 Total views", episodes:[{title:"Video",date:"2004",duration:"1:20:00",thumbnail:"https://imglink.cc/cdn/Xc8XDs0_Y_.jpg"}] },
 ];
 
 // Uses each episode's own real data (thumbnail/date/duration) directly when the
