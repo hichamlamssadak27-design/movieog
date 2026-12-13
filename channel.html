@@ -29,6 +29,7 @@
   </div>
 </div>
 <script src="data.js"></script>
+<script src="categories.js"></script>
 <script>
     const CARDS_PER_PAGE = 10;
     let currentPage = 1;
@@ -36,10 +37,10 @@
 
     const LABELS = {
         most_watched: '🔥 Most Watched',
-        new_added:    '🆕 New Added',
-        english:      '🎬 English Movies',
-        classic:      '🎞️ Classic Movies'
+        new_added:    '🆕 New Added'
     };
+    // Category pages (english, classic, japanese, ...) come from categories.js
+    Object.keys(CATEGORIES).forEach(function(key){ LABELS[key] = CATEGORIES[key].title; });
 
     function buildList(type) {
         if (type === 'most_watched') {
@@ -48,11 +49,8 @@
         if (type === 'new_added') {
             return games.slice().reverse();
         }
-        if (type === 'english') {
-            return games.filter(function(g){ return g.category === 'english'; });
-        }
-        if (type === 'classic') {
-            return games.filter(function(g){ return g.category === 'classic'; });
+        if (CATEGORIES[type]) {
+            return games.filter(function(g){ return hasCategory(g, type); });
         }
         return games.slice();
     }
