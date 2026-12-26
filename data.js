@@ -135,6 +135,7 @@ const games = [
 { title:"Post 115", epCount:1, categories:["italian"], img:"https://imglink.cc/cdn/Gcn6ynRlH-.jpg", views:"2,088 Total views", episodes:[{title:"Video",date:"2010",duration:"1:25:00",thumbnail:"https://imglink.cc/cdn/VRhD0vUzsM.jpg"}] },
 { title:"Post 116", epCount:1, categories:["italian"], img:"https://imglink.cc/cdn/9K8DhdXzgu.jpg", views:"1,864 Total views", episodes:[{title:"Video",date:"2026",duration:"1:09:00",thumbnail:"https://imglink.cc/cdn/PWeTX1t1Fr.jpg"}] },
 { title:"Post 117", epCount:1, categories:["italian"], img:"https://imglink.cc/cdn/p8E2x1W8aY.jpg", views:"3,756 Total views", episodes:[{title:"Video",date:"2025",duration:"1:29:00",thumbnail:"https://imglink.cc/cdn/Mnuwh1qAGl.jpg"}] },
+{ title:"Post 118", epCount:1, categories:["italian"], img:"https://imglink.cc/cdn/hCwbgNkscA.jpg", views:"3,756 Total views", episodes:[{title:"Video",date:"2016",duration:"3:15:00",thumbnail:"https://imglink.cc/cdn/WYhHAzV69g.jpg"}] },
 
 ];
 
