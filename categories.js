@@ -16,7 +16,9 @@ const CATEGORIES = {
     classic:  { name: 'Classic Movies',  title: '🎞️ Classic Movies'  },
     japanese: { name: 'Japanese Movies', title: '🎬 Japanese Movies' },
     italian:  { name: 'Italian Movies',  title: '🎬 Italian Movies'  },
-   
+    russian:  { name: 'Russian Movies',  title: '🎬 Russian Movies'  },
+    spanish:  { name: 'Spanish Movies',  title: '🎬 Spanish Movies'  },
+    french:   { name: 'French Movies',   title: '🎬 French Movies'   }
 };
 
 // Returns a movie's categories as an array (supports `categories` and the old `category`).
