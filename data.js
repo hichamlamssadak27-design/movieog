@@ -168,7 +168,18 @@ const games = [
 { title:"Post 148", epCount:1, categories:["spanish"], img:"https://imglink.cc/cdn/3nUyusvSk_.jpg", views:"3,578 Total views", episodes:[{title:"Video",date:"2011",duration:"1:56:00",thumbnail:"https://imglink.cc/cdn/xO7GGw1EQk.jpg"}] },
 { title:"Post 149", epCount:1, categories:["spanish"], img:"https://imglink.cc/cdn/SNg-yRCGIb.jpg", views:"3,578 Total views", episodes:[{title:"Video",date:"2013",duration:"1:42:00",thumbnail:"https://imglink.cc/cdn/HAOWS30upv.jpg"}] },
 { title:"Post 150", epCount:1, categories:["spanish"], img:"https://imglink.cc/cdn/rwPtDvZZEP.jpg", views:"3,578 Total views", episodes:[{title:"Video",date:"2015",duration:"1:19:00",thumbnail:"https://imglink.cc/cdn/qFlc0B-IEk.jpg"}] },
-
+{ title:"Post 151", epCount:1, categories:["french"], img:"https://imglink.cc/cdn/YVrCHkIQOW.jpg", views:"2,251 Total views", episodes:[{title:"Video",date:"2018",duration:"1:24:00",thumbnail:"https://imglink.cc/cdn/KCVoMgpbDg.jpg"}] },
+{ title:"Post 152", epCount:1, categories:["french"], img:"https://imglink.cc/cdn/vmNRs6LESn.jpg", views:"1,522 Total views", episodes:[{title:"Video",date:"2020",duration:"1:41:00",thumbnail:"https://imglink.cc/cdn/PJ2mbE5S5w.jpg"}] },
+{ title:"Post 153", epCount:1, categories:["french"], img:"https://imglink.cc/cdn/xbwLbMKynw.jpg", views:"2,857 Total views", episodes:[{title:"Video",date:"2021",duration:"2:13:00",thumbnail:"https://imglink.cc/cdn/TCCkoMMCRA.jpg"}] },
+{ title:"Post 154", epCount:1, categories:["french"], img:"https://imglink.cc/cdn/lSpUGAAg_l.jpg", views:"1,556 Total views", episodes:[{title:"Video",date:"2019",duration:"1:51:00",thumbnail:"https://imglink.cc/cdn/SZotyMhfss.jpg"}] },
+{ title:"Post 155", epCount:1, categories:["french"], img:"https://imglink.cc/cdn/GIzRZ4AQnw.jpg", views:"1,800 Total views", episodes:[{title:"Video",date:"2018",duration:"2:02:00",thumbnail:"https://imglink.cc/cdn/Vl2aCfG8e0.jpg"}] },
+{ title:"Post 156", epCount:1, categories:["french"], img:"https://imglink.cc/cdn/-sIqmC5Yqo.jpg", views:"2,808 Total views", episodes:[{title:"Video",date:"2020",duration:"1:52:00",thumbnail:"https://imglink.cc/cdn/65dpDQiB6O.jpg"}] },
+{ title:"Post 157", epCount:1, categories:["french"], img:"https://imglink.cc/cdn/7IuJ2GTUB0.jpg", views:"1,508 Total views", episodes:[{title:"Video",date:"2018",duration:"1:49:00",thumbnail:"https://imglink.cc/cdn/4UmKCP4B4f.jpg"}] },
+{ title:"Post 158", epCount:1, categories:["french"], img:"https://imglink.cc/cdn/HM94Rfgei7.jpg", views:"2,868 Total views", episodes:[{title:"Video",date:"2021",duration:"2:14:00",thumbnail:"https://imglink.cc/cdn/iXcA3Wpxrl.jpg"}] },
+{ title:"Post 159", epCount:1, categories:["french"], img:"https://imglink.cc/cdn/AryafJl17M.jpg", views:"1,808 Total views", episodes:[{title:"Video",date:"2017",duration:"1:14:00",thumbnail:"https://imglink.cc/cdn/9eN2Q0SdLS.jpg"}] },
+{ title:"Post 160", epCount:1, categories:["french"], img:"https://imglink.cc/cdn/flfxBVPdvY.jpg", views:"1,942 Total views", episodes:[{title:"Video",date:"2021",duration:"1:50:00",thumbnail:"https://imglink.cc/cdn/vCAjViwmkF.jpg"}] },
+{ title:"Post 161", epCount:1, categories:["french"], img:"https://imglink.cc/cdn/Qz-fLW-2bf.jpg", views:"1,754 Total views", episodes:[{title:"Video",date:"2022",duration:"1:34:00",thumbnail:"https://imglink.cc/cdn/Z7QLolOig8.jpg"}] },
+{ title:"Post 162", epCount:1, categories:["french"], img:"https://imglink.cc/cdn/yP-PfmizLw.jpg", views:"1,658 Total views", episodes:[{title:"Video",date:"2019",duration:"2:11:00",thumbnail:"https://imglink.cc/cdn/FzEes8GC3Y.jpg"}] },
 ];
 
 // Uses each episode's own real data (thumbnail/date/duration) directly when the
